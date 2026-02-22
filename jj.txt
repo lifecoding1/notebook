@@ -1,0 +1,11 @@
+IrdH6bUF1urBQ71r
+
+
+
+
+project1
+
+
+
+mongodb+srv://project1:IrdH6bUF1urBQ71r
+@cluster0.nxctgg4.mongodb.net/?appName=Cluster0
